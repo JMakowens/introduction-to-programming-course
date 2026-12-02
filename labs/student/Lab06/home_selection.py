@@ -28,11 +28,7 @@ def choose_scenes(records, max_cloud, max_size_mb):
         assessment = assess_scene(record, max_cloud)
 
         if assessment == "ELIGIBLE" and record["size_mb"] <= max_size_mb:
-            selected.append({
-                "scene_id": record["scene_id"],
-                "size_mb": record["size_mb"]
-            })
-
+            selected.append({"scene_id": record["scene_id"], "size_mb": record["size_mb"]})
     return selected
 
 
