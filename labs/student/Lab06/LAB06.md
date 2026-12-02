@@ -122,3 +122,31 @@ Write only these three short answers:
 At home assistance is allowed. Make your initial prediction and coding attempt first, then ask for a hint or help with one part if needed. You remain responsible for explaining your loop and the two limits.
 
 Submit the completed `home_selection.py` and `lab06_notes.md` through the existing repository workflow. Keep generated CSVs in the ignored results folder. This homework is separate from any agreed class catch-up work.
+
+
+
+## Prediction at 250 MB
+
+I predicted that the selected scenes would be:
+
+- H1 — 250 MB
+- H3 — 150 MB
+- H1 — 100 MB
+
+The saved report in `results/home_selection.csv` agreed with this prediction.
+
+One row exactly at the 250 MB limit was the first `H1` scene, and it was included because the condition uses `<=`.
+
+One excluded row was [write the scene_id of an excluded row from the CSV] because it was [not ELIGIBLE / larger than 250 MB].
+
+## Result at 100 MB
+
+At an individual size limit of 100 MB, the first `H1` scene with size 250 MB and the `H3` scene with size 150 MB were excluded.
+
+For example, the first `H1` scene with size 250 MB was excluded because 250 MB is greater than 100 MB. The second `H1` scene with size 100 MB was included because 100 MB is exactly at the limit and the condition uses `<=`.
+
+## LLM use
+
+I used an LLM. I accepted its suggestion to use one `if` statement checking both `assessment == "ELIGIBLE"` and `record["size_mb"] <= max_size_mb`.
+
+The exact example I checked was the first `H1` scene, which has size 250 MB. It was correctly included because its assessment was `ELIGIBLE` and its size is exactly equal to the 250 MB individual limit.
