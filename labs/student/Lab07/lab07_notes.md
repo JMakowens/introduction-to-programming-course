@@ -29,9 +29,11 @@ My calculation
 
 | Comparison between 27 and 29 September | East change (mm) | North change (mm) |
 |---|---:|---:|
-| Class CSV | | |
-| Full NGL download | | |
+| Class CSV |-37.706 | 10.535|
+| Full NGL download |-37.706 |10.535 |
+
 
 How closely do the two estimates agree? If they differ, what do the source rows show?
+They agree to within 0.001 mm. Both files have the same fractional east and
+north values on 27 and 29 September, so there is no difference to explain.
 
-Optional, 0 points. When does rapid motion after the earthquake become hard to distinguish from the later trend?
